@@ -1,0 +1,11 @@
+model:
+  type: lstm
+  hidden: 64
+  layers: 2
+training:
+  batch: 64
+  epochs: 20
+  lr: 1e-3
+preprocessing:
+  window: 12
+  horizon: 6
